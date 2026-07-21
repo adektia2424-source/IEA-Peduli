@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IEA Peduli</title>
+<style>
+body{font-family:Arial;margin:0;background:#f5f5f5;padding-bottom:70px}
+.header{background:#C62828;color:white;padding:15px;display:flex;align-items:center;gap:10px;font-size:18px;font-weight:bold;position:sticky;top:0}
+.header img{height:45px}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:white;display:flex;justify-content:space-around;padding:8px 0;box-shadow:0 -2px 5px rgba(0,0,0,0.1)}
+.nav-btn{color:#777;text-decoration:none;font-size:11px;text-align:center}
+.nav-btn.active{color:#C62828;font-weight:bold}
+.section{display:none}
+.section.active{display:block}
+.card{background:white;margin:15px;border-radius:12px;padding:15px;box-shadow:0 2px 5px rgba(0,0,0,0.1)}
+.btn{display:block;background:#25D366;color:white;text-align:center;padding:10px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:8px;font-size:14px}
+.btn2{display:block;background:#C62828;color:white;text-align:center;padding:10px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:8px;font-size:14px}
+.badge{display:inline-block;background:#FFEBEE;color:#C62828;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold}
+.badge-merah{background:#FFCDD2;color:#B71C1C}
+.progress{background:#eee;border-radius:10px;height:10px;margin:10px 0;overflow:hidden}
+.progress-bar{background:#C62828;height:10px}
+h3{margin:10px 0 5px 0}
+p{margin:5px 0;color:#555;font-size:14px}
+</style>
+<script>
+function showSection(id){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.currentTarget.classList.add('active');
+}
+</script>
+</head>
+<body>
+
+<div class="header"><img src="LOGO_IEA.png"> IEA PEDULI</div>
+
+<!-- 1. BERANDA -->
+<div id="beranda" class="section active">
+  <div class="card">
+    <div class="badge">Program Utama</div>
+    <h3>IEA Peduli Sembako</h3>
+    <p>Bantu 100 Paket Sembako untuk Dhuafa Rantau Prapat</p>
+    <div class="progress"><div class="progress-bar" style="width:67%"></div></div>
+    <p><b>Terkumpul: Rp 6.700.000 / Rp 10.000.000</b></p>
+    <a href="https://wa.me/6285361696602" class="btn2">Donasi 1 Klik</a>
+  </div>
+
+  <div class="card">
+    <div class="badge badge-merah">🚨 DARURAT BENCANA</div>
+    <h3>🔥 Bantu Korban Kebakaran</h3>
+    <p>5 Rumah warga di Bilah Barat terbakar. Butuh pakaian + sembako</p>
+    <div class="progress"><div class="progress-bar" style="width:40%"></div></div>
+    <a href="https://wa.me/6285361696602?text=Donasi%20Korban%20Kebakaran" class="btn2">Donasi Sekarang</a>
+  </div>
+
+  <div class="card">
+    <div class="badge badge-merah">🚨 DARURAT BENCANA</div>
+    <h3>🌊 Bantu Korban Banjir</h3>
+    <p>Banjir di Aek Kanopan. 200 KK terdampak. Butuh air bersih</p>
+    <div class="progress"><div class="progress-bar" style="width:55%"></div></div>
+    <a href="https://wa.me/6285361696602?text=Donasi%20Korban%20Banjir" class="btn2">Donasi Sekarang</a>
+  </div>
+</div>
+
+<!-- 2. DARURAT SAKIT -->
+<div id="darurat" class="section">
+  <div class="card">
+    <div class="badge">Terverifikasi RS</div>
+    <h3>Bantu Pak Budi Operasi Jantung</h3>
+    <p>RSUD Rantau Prapat. Target: Rp 15.000.000</p>
+    <div class="progress"><div class="progress-bar" style="width:30%"></div></div>
+    <p><b>Update 5 Okt:</b> Sudah masuk ruang operasi. Dana terpakai Rp 8jt</p>
+    <a href="https://wa.me/6285361696602?text=Donasi%20Pak%20Budi%20Rp10rb" class="btn">Donasi 10rb</a>
+    <a href="https://wa.me/6285361696602?text=Donasi%20Pak%20Budi%20Rp50rb" class="btn">Donasi 50rb</a>
+    <a href="https://wa.me/6285361696602?text=Donasi%20Pak%20Budi%20Rp100rb" class="btn">Donasi 100rb</a>
+  </div>
+</div>
+
+<!-- 3. ARISAN -->
+<div id="arisan" class="section">
+  <div class="card">
+    <h3>Arisan Donasi IEA</h3>
+    <p>Rp 10.000 / minggu. Otomatis untuk program IEA</p>
+    <p><b>200 Donatur bergabung</b></p>
+    <a href="https://wa.me/6285361696602?text=Daftar%20Arisan%20Donasi%2010rb" class="btn2">Daftar Arisan</a>
+  </div>
+</div>
+
+<!-- 4. WAKAFSKILL -->
+<div id="wakaf" class="section">
+  <div class="card">
+    <h3>Wakaf Skill IEA</h3>
+    <p>Donasikan tenaga & skill kamu</p>
+    <p>• Ngajar anak yatim<br>• Desain Poster<br>• Relawan Bencana</p>
+    <a href="https://wa.me/6285361696602?text=Saya%20mau%20Wakaf%20Skill" class="btn2">Daftar Relawan</a>
+  </div>
+</div>
+
+<!-- 5. JEJAK SAYA -->
+<div id="jejak" class="section">
+  <div class="card">
+    <h3>Jejak Sedekah Saya</h3>
+    <p>Total Donasi: Rp 250.000</p>
+    <p>Target Bulan Ini: Rp 500.000</p>
+    <div class="progress"><div class="progress-bar" style="width:50%"></div></div>
+    <p><i>Riwayat: Sembako Rp 50rb, Banjir Rp 200rb</i></p>
+  </div>
+</div>
+
+<!-- 6. PROFIL -->
+<div id="profil" class="section">
+  <div class="card">
+    <h3>Profil Saya</h3>
+    <p><b>Lencana:</b> Donatur Emas 🥇</p>
+    <p><b>Admin IEA:</b></p>
+    <a href="https://wa.me/6285361696602" class="btn">Zul Fauzi</a>
+    <a href="https://wa.me/6282162057734" class="btn">Bagus</a>
+    <a href="https://wa.me/6282370862170" class="btn">Yuda Prana</a>
+    <a href="https://wa.me/6283197724698" class="btn">Ega Yuda</a>
+  </div>
+</div>
+
+<!-- NAVIGASI BAWAH -->
+<div class="bottom-nav">
+  <a href="#" onclick="showSection('beranda')" class="nav-btn active">🏠<br>Beranda</a>
+  <a href="#" onclick="showSection('darurat')" class="nav-btn">🚨<br>Darurat</a>
+  <a href="#" onclick="showSection('arisan')" class="nav-btn">💰<br>Arisan</a>
+  <a href="#" onclick="showSection('wakaf')" class="nav-btn">🤝<br>Wakaf</a>
+  <a href="#" onclick="showSection('jejak')" class="nav-btn">📊<br>Jejak</a>
+  <a href="#" onclick="showSection('profil')" class="nav-btn">👤<br>Profil</a>
+</div>
+
+</body>
+</html>
